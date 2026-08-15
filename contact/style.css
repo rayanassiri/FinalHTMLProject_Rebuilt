@@ -1,0 +1,134 @@
+/* استيراد خط القاهرة Cairo المقروء والمريح */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+/* 1. إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', Arial, sans-serif;
+}
+
+body {
+    background-color: #f8fafc; /* خلفية هادئة ومريحة للعين */
+    color: #334155;
+    line-height: 1.8;
+    direction: rtl;
+}
+
+/* 2. رأس الصفحة (Header) */
+header {
+    background-color: #1e293b; /* كحلي داكن موحد */
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+nav a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* 3. الحاوية الرئيسية (Main Container) */
+.container, main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* 4. البطاقات والأقسام (Sections & Cards) */
+section {
+    background-color: #ffffff;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+section h2, section h3 {
+    color: #0f172a;
+    font-size: 1.35rem;
+    font-weight: 700;
+    border-right: 4px solid #0284c7;
+    padding-right: 12px;
+    margin-bottom: 18px;
+}
+
+/* 5. نماذج الإدخال (Forms & Inputs) */
+form label {
+    font-weight: 600;
+    color: #475569;
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #1e293b;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    box-sizing: border-box;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #0284c7;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* 6. الأزرار (Buttons) */
+button[type="submit"],
+input[type="submit"] {
+    background-color: #0284c7;
+    color: #ffffff;
+    padding: 11px 24px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    width: 100%;
+}
+
+button[type="submit"]:hover,
+input[type="submit"]:hover {
+    background-color: #0369a1;
+}
+
+/* 7. تذييل الصفحة (Footer) */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+    font-size: 0.85rem;
+}

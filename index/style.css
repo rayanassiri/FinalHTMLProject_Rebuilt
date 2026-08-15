@@ -1,0 +1,157 @@
+ /* 1. الخطوط والإعدادات العامة */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', Arial, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+    direction: rtl;
+}
+
+/* 2. الهيدر والشريط العلوي */
+header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px 15px;
+}
+
+header h1 {
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* 3. الحاوية والأقسام */
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+section {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+h2 {
+    color: #0f172a;
+    margin-bottom: 15px;
+    border-right: 4px solid #0284c7;
+    padding-right: 10px;
+    font-size: 20px;
+}
+
+article {
+    background: #f8fafc;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border-right: 3px solid #0284c7;
+}
+
+article h3 {
+    color: #1e293b;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+/* 4. التحكّم بحجم الصور والفيديو (تصغير وتنسيق أنيق) */
+img, video {
+    display: block;
+    max-width: 280px; /* تحديد أقصى عرض بحجم صغير ومناسب */
+    width: 100%;
+    height: auto;
+    margin: 15px auto; /* تتصنيف الوسائط في المنتصف */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+}
+img {
+    object-fit: cover; /* لضمان ملء الصورة بشكل جيد */
+    height: 160px; /* ارتفاع ثابت للصور */
+}
+/* 5. النماذج والحقول */
+label {
+    font-weight: 600;
+    color: #475569;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus, textarea:focus {
+    border-color: #0284c7;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+button[type="submit"] {
+    background-color: #0284c7;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+button[type="submit"]:hover {
+    background-color: #0369a1;
+}
+
+/* 6. الفوتر */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 40px;
+}
